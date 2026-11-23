@@ -1,4 +1,4 @@
-// Node.js 22+. Install: npm install @ilyautov/cordon@0.11.0
+// Node.js 22+. Install: npm install @ilyautov/cordon@0.13.0
 // Run: node reproduce.mjs [file:///absolute/path/to/cordon/dist/index.js]
 // Gate-only fixtures: none of the six named tools is implemented or executed.
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -8,7 +8,7 @@ import assert from 'node:assert/strict'
 
 const fixtures = JSON.parse(readFileSync(new URL('./scenarios.json', import.meta.url), 'utf8'))
 const { Cordon, DEFAULT_POLICY, VERSION } = await import(process.argv[2] ?? '@ilyautov/cordon')
-assert.equal(VERSION, '0.11.0', 'Use the pinned Cordon version for this reproduction')
+assert.equal(VERSION, '0.13.0', 'Use the pinned Cordon version for this reproduction')
 assert.equal(fixtures.version, VERSION)
 assert.deepEqual(fixtures.cases.map(({ id }) => id), ['reviews', 'analytics', 'files'])
 const expected = {

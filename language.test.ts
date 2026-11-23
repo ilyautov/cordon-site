@@ -19,4 +19,5 @@ for (const path of ['/v7/', '/v7/index.html', '/v7/ru/', '/v7/en/index.html']) {
 }
 assert.deepEqual(readDemoState('?case=files&branch=normal&install=mcp&motion=off'), {selectedCase:'files',branch:'normal',install:'mcp',paused:true})
 assert.deepEqual(readDemoState('?case=<script>&branch=wrong&install=unknown&motion=foo'), {selectedCase:'analytics',branch:'suspicious',install:'claude',paused:false})
+for (const key of ['codex', 'kimi', 'deepseek']) assert.equal(readDemoState('?install=' + key).install, key)
 console.log('Language preferences, blocked storage, locale URLs and demo state: passed.')

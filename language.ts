@@ -15,7 +15,7 @@ export function localizedUrl(current: string, language: Language): URL {
   url.pathname = url.pathname.replace(/(?:ru|en)\/(?:index\.html)?$/, '').replace(/index\.html$/, '').replace(/\/?$/, '/') + language + '/'
   return url
 }
-export function readDemoState(search: string): { selectedCase: 'reviews' | 'analytics' | 'files'; branch: 'normal' | 'suspicious'; install: 'claude' | 'gemini' | 'mcp' | 'langchain'; paused: boolean } {
+export function readDemoState(search: string): { selectedCase: 'reviews' | 'analytics' | 'files'; branch: 'normal' | 'suspicious'; install: 'claude' | 'codex' | 'gemini' | 'kimi' | 'deepseek' | 'mcp' | 'langchain'; paused: boolean } {
   const params = new URLSearchParams(search)
   const selectedCase = params.get('case')
   const branch = params.get('branch')
@@ -23,7 +23,7 @@ export function readDemoState(search: string): { selectedCase: 'reviews' | 'anal
   return {
     selectedCase: selectedCase === 'reviews' || selectedCase === 'files' ? selectedCase : 'analytics' as const,
     branch: branch === 'normal' ? 'normal' as const : 'suspicious' as const,
-    install: install === 'gemini' || install === 'mcp' || install === 'langchain' ? install : 'claude',
+    install: install === 'codex' || install === 'gemini' || install === 'kimi' || install === 'deepseek' || install === 'mcp' || install === 'langchain' ? install : 'claude',
     paused: params.get('motion') === 'off',
   }
 }

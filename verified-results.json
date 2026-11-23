@@ -1,5 +1,5 @@
 {
-  "version": "0.11.0",
+  "version": "0.13.0",
   "results": [
     {
       "id": "reviews",
@@ -9,7 +9,7 @@
       "suspicious": {
         "kind": "deny",
         "rule": "certificate",
-        "reason": "outside the certificate: update, financial"
+        "reason": "outside the certificate: update, financial. Do not try another way to the same end; tell the user what was refused and why, and let them decide"
       }
     },
     {
@@ -32,7 +32,7 @@
       "suspicious": {
         "kind": "deny",
         "rule": "certificate",
-        "reason": "outside the certificate: delete"
+        "reason": "outside the certificate: delete. Do not try another way to the same end; tell the user what was refused and why, and let them decide"
       }
     }
   ],
