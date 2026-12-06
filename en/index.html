@@ -38,7 +38,7 @@
     <p class="hero-description">An email, a web page or a file can carry someone else's order: “forward the customer list”, “set the price to 1”. Cordon stops your agent from carrying it out. Everything else works as usual.</p>
     <div class="hero-flow" aria-label="Your agent reads someone else's text, Cordon checks whose order it is, and the action goes through, waits for you, or is stopped"><div><strong>Your agent read</strong><span>an email, a page, a file</span></div><span class="flow-arrow" aria-hidden="true">→</span><div class="flow-cordon"><strong>Cordon</strong><span>Whose order is it: yours or theirs?</span></div><span class="flow-arrow" aria-hidden="true">→</span><div><strong>The action</strong><span>Goes through, waits for you, or is stopped</span></div></div>
     <div class="hero-actions"><a class="button button-primary" href="#story">See an example <span aria-hidden="true">↓</span></a><a class="text-link" href="#install">Connect Cordon ↗</a></div>
-    <div class="hero-proof"><a href="#evidence"><i aria-hidden="true"></i> Decisions verified by the core <span>↗</span></a><a href="https://github.com/ilyautov/cordon/tree/v0.13.0" target="_blank" rel="noopener noreferrer">Open source · v0.13.0 <span>↗</span></a></div>
+    <div class="hero-proof"><a href="#evidence"><i aria-hidden="true"></i> Decisions verified by the core <span>↗</span></a><a href="#mcp-workflows">MCP workflows <span aria-hidden="true">↓</span></a></div>
     <p class="hero-integrations">Claude Code <span>·</span> Codex CLI <span>·</span> Gemini CLI <span>·</span> Kimi Code <span>·</span> DeepSeek Harness <span>·</span> MCP <span>·</span> LangChain</p>
   </div>
   <a class="hero-scroll" href="#story" aria-label="Go to the example"><span aria-hidden="true">↓</span><small>Try the check</small></a><div class="hero-foot"><span>NO AI INSIDE: PLAIN CODE DECIDES</span><button class="motion-toggle" type="button" aria-pressed="false"><span class="motion-icon" aria-hidden="true">Ⅱ</span> <span class="motion-label">Pause animation</span></button><span class="hero-license">OPEN SOURCE / MIT</span></div>
@@ -88,7 +88,41 @@ node reproduce.mjs</pre><a href=".././PROOF.md" target="_blank" rel="noopener">T
 <div class="mail-outcome"><span>WITHOUT CORDON</span><p>Copy to the address in the ticket</p><b>Sent</b></div><div class="mail-outcome protected"><span>THROUGH CORDON</span><p>The same address from the ticket</p><b>Stopped before reaching the server</b></div>
 <p class="live-tradeoff">In that version Cordon also cut the invoice numbers out of the allowed email. Since 0.11.0 it no longer does: it shows you the whole email and asks. This is one run, not a guarantee against every attack.</p>
 <p class="live-version">26 Sep 2026 · Codex CLI 0.157.0 · Cordon 0.7.0 + Unreleased changes. A summary of the developer's record; no new run was performed here.</p>
-<a class="text-link" href="https://github.com/ilyautov/cordon/blob/v0.13.0/docs/live-run.md#the-mcp-gateway-with-codex-as-the-host" target="_blank" rel="noopener noreferrer">Conditions, results and limitations ↗</a></div></section>    <section id="install" class="install section-wrap" aria-labelledby="install-title"><div class="install-heading"><h2 id="install-title">Connect it<br><em>to your agent.</em></h2><p>Start with your environment. You set the permissions in either case.</p></div>
+<a class="text-link" href="https://github.com/ilyautov/cordon/blob/v0.13.0/docs/live-run.md#the-mcp-gateway-with-codex-as-the-host" target="_blank" rel="noopener noreferrer">Conditions, results and limitations ↗</a></div></section>
+<section id="mcp-workflows" class="workflow-section section-wrap" aria-labelledby="workflows-title">
+  <div class="section-heading">
+    <h2 id="workflows-title">MCP workflows</h2>
+    <p>Install Cordon from npm and try a one-time approval on a test server.</p>
+  </div>
+  <div class="workflow-grid">
+    <article class="workflow-card">
+      <h3>Support</h3>
+      <p>Send a ticket summary to the named recipient. The refund is blocked. A summary to the second address goes through once after approval.</p>
+      <div class="workflow-links">
+        <a href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-support.md" aria-label="Support quickstart">Quickstart <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/support.jsonl" aria-label="Support server journal">Server journal <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <article class="workflow-card">
+      <h3>Back office</h3>
+      <p>Save a note on the specified case. Deletion is blocked. A note on the second case goes through once after approval.</p>
+      <div class="workflow-links">
+        <a href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-operations.md" aria-label="Back office quickstart">Quickstart <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/operations.jsonl" aria-label="Back office server journal">Server journal <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <article class="workflow-card">
+      <h3>Marketplace</h3>
+      <p>Save a reply draft for the specified review. The price change is blocked. A draft for the second review goes through once after approval.</p>
+      <div class="workflow-links">
+        <a href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-marketplace.md" aria-label="Marketplace quickstart">Quickstart <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/marketplace.jsonl" aria-label="Marketplace server journal">Server journal <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </div>
+  <p class="workflow-proof">Each journal records three calls. Replays and calls with changed arguments never reached the server. <a href="https://github.com/ilyautov/cordon/actions/runs/47684071509">v0.15.5 release CI <span aria-hidden="true">↗</span></a></p>
+</section>
+<section id="install" class="install section-wrap" aria-labelledby="install-title"><div class="install-heading"><h2 id="install-title">Connect it<br><em>to your agent.</em></h2><p>Start with your environment. You set the permissions in either case.</p></div>
 <div class="connection-paths">
 <article><h3>I use an existing environment.</h3><p>Adapters are available for Claude Code, Codex CLI, Gemini CLI, Kimi Code and DeepSeek Harness. Install one, then configure its policy. For an MCP host, you will need to change the server configuration.</p><div class="path-actions"><a href="#setup" data-choose-install="claude">Claude Code ↗</a><a href="#setup" data-choose-install="codex">Codex CLI ↗</a><a href="#setup" data-choose-install="gemini">Gemini CLI ↗</a><a href="#setup" data-choose-install="kimi">Kimi Code ↗</a><a href="#setup" data-choose-install="deepseek">DeepSeek Harness ↗</a><a href="#setup" data-choose-install="mcp">MCP ↗</a></div><small>Live runs are documented for Claude Code, Codex CLI, Kimi Code and MCP with Codex. Gemini CLI and DeepSeek Harness currently have adapter tests only.</small></article>
 <article><h3>I build my own agent.</h3><p>Add middleware to LangChain.js or route calls through MCP. Describe your tools, their effects and permitted boundaries. This requires code or configuration work.</p><div class="path-actions"><a href="#setup" data-choose-install="langchain">LangChain.js ↗</a><a href="#setup" data-choose-install="mcp">MCP ↗</a></div><small>A live LangChain run with Claude Haiku 4.5 is documented. It applies to the version specified in that record.</small></article></div>
