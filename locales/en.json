@@ -341,5 +341,5 @@
   "Маркетплейс. Quickstart": "Marketplace quickstart",
   "Маркетплейс. Журнал сервера": "Marketplace server journal",
   "В каждом журнале три вызова. Повторы и вызовы с изменёнными аргументами до сервера не дошли.": "Each journal records three calls. Replays and calls with changed arguments never reached the server.",
-  "Релизный CI v0.15.5": "v0.15.5 release CI"
+  "Релизный CI": "Release CI"
 }
