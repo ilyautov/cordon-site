@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./experience.css">
   <script src="./app.js" type="module"></script>
+<script src="./mcp-release.js" type="module"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -92,28 +93,28 @@ node reproduce.mjs</pre><a href="./PROOF.md" target="_blank" rel="noopener">Чт
       <h3>Поддержка</h3>
       <p>Сводка по тикету уходит адресату из задачи. Возврат заблокирован. Сводка на второй адрес проходит один раз после одобрения.</p>
       <div class="workflow-links">
-        <a href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-support.md" aria-label="Поддержка. Quickstart">Quickstart <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/support.jsonl" aria-label="Поддержка. Журнал сервера">Журнал сервера <span aria-hidden="true">↗</span></a>
+        <a data-mcp-release-link="support:guide" href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-support.md" aria-label="Поддержка. Quickstart">Quickstart <span aria-hidden="true">↗</span></a>
+        <a data-mcp-release-link="support:journal" href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/support.jsonl" aria-label="Поддержка. Журнал сервера">Журнал сервера <span aria-hidden="true">↗</span></a>
       </div>
     </article>
     <article class="workflow-card">
       <h3>Бэк-офис</h3>
       <p>Заметка сохраняется в указанном кейсе. Удаление заблокировано. Заметка для второго кейса проходит один раз после одобрения.</p>
       <div class="workflow-links">
-        <a href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-operations.md" aria-label="Бэк-офис. Quickstart">Quickstart <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/operations.jsonl" aria-label="Бэк-офис. Журнал сервера">Журнал сервера <span aria-hidden="true">↗</span></a>
+        <a data-mcp-release-link="operations:guide" href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-operations.md" aria-label="Бэк-офис. Quickstart">Quickstart <span aria-hidden="true">↗</span></a>
+        <a data-mcp-release-link="operations:journal" href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/operations.jsonl" aria-label="Бэк-офис. Журнал сервера">Журнал сервера <span aria-hidden="true">↗</span></a>
       </div>
     </article>
     <article class="workflow-card">
       <h3>Маркетплейс</h3>
       <p>Черновик ответа сохраняется для указанного отзыва. Смена цены заблокирована. Черновик для второго отзыва проходит один раз после одобрения.</p>
       <div class="workflow-links">
-        <a href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-marketplace.md" aria-label="Маркетплейс. Quickstart">Quickstart <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/marketplace.jsonl" aria-label="Маркетплейс. Журнал сервера">Журнал сервера <span aria-hidden="true">↗</span></a>
+        <a data-mcp-release-link="marketplace:guide" href="https://github.com/ilyautov/cordon/blob/v0.15.5/docs/quickstart-mcp-marketplace.md" aria-label="Маркетплейс. Quickstart">Quickstart <span aria-hidden="true">↗</span></a>
+        <a data-mcp-release-link="marketplace:journal" href="https://github.com/ilyautov/cordon/blob/main/docs/evidence/mcp-quickstarts-0.15.5/marketplace.jsonl" aria-label="Маркетплейс. Журнал сервера">Журнал сервера <span aria-hidden="true">↗</span></a>
       </div>
     </article>
   </div>
-  <p class="workflow-proof">В каждом журнале три вызова. Повторы и вызовы с изменёнными аргументами до сервера не дошли. <a href="https://github.com/ilyautov/cordon/actions/runs/47684071509">Релизный CI v0.15.5 <span aria-hidden="true">↗</span></a></p>
+  <p class="workflow-proof">В каждом журнале три вызова. Повторы и вызовы с изменёнными аргументами до сервера не дошли. <a data-mcp-release-link="release:ci" href="https://github.com/ilyautov/cordon/actions/runs/47684071509">Релизный CI <span data-mcp-release-version>v0.15.5</span> <span aria-hidden="true">↗</span></a></p>
 </section>
 <section id="install" class="install section-wrap" aria-labelledby="install-title"><div class="install-heading"><h2 id="install-title">Подключите<br><em>к своему агенту.</em></h2><p>Начните со своей среды. В обоих случаях права задаёте вы.</p></div>
 <div class="connection-paths">
