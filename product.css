@@ -19,3 +19,30 @@
 .workflow-links a:focus-visible,.workflow-proof a:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
 .workflow-proof{margin-top:32px;color:var(--muted);font-size:13px;line-height:1.7}
 @media(max-width:760px){.workflow-grid{grid-template-columns:1fr;gap:28px}.workflow-card p{margin-bottom:12px}}
+
+.hero h1,html[lang=en] .hero h1{font-size:clamp(65px,7.8vw,125px)}
+.launch-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;list-style:none;max-width:605px;margin:28px 0 0;padding:0}
+.launch-flow li{position:relative;display:grid;align-content:center;gap:5px;min-height:64px;padding:9px 12px;border-top:1px solid #b5c0a96c;background:#101713e8;color:var(--paper)}
+.launch-flow li:not(:last-child)::after{content:'→';position:absolute;right:-20px;top:50%;transform:translateY(-50%);color:var(--amber);font:13px var(--mono)}
+.launch-flow .launch-gate{border-top:2px solid var(--amber)}
+.launch-flow strong{font:600 23px/1 var(--display)}
+.launch-flow span{color:#c5cfbb;font-size:12px;line-height:1.3}
+.launch-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 22px;border-block:1px solid var(--line)}
+.launch-proof>div{display:grid;grid-template-rows:auto 1fr;gap:5px;min-width:0;padding:14px clamp(8px,2vw,22px) 17px;border-inline-start:1px solid var(--line)}
+.launch-proof>div:first-child{border-inline-start:0;padding-inline-start:0}
+.launch-proof dd{grid-row:1;margin:0;font:600 clamp(51px,7vw,105px)/.9 var(--display);color:#f8b09e}
+.launch-proof .delivery dd{color:var(--lime)}
+.launch-proof dt{grid-row:2;font-size:13px;line-height:1.35;color:#c5cfbb}
+.workflow-outcomes{width:100%;margin:14px 0 16px}
+.workflow-outcomes>div{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;padding:8px 0;border-bottom:1px solid var(--line)}
+.workflow-outcomes dt{font:11px/1.35 var(--mono);color:var(--lime)}
+.workflow-outcomes>div+div dt{color:#f8b09e}
+.workflow-outcomes dd{margin:0;color:var(--paper);font-size:15px}
+@media(max-width:760px){
+  .hero h1,html[lang=en] .hero h1{font-size:clamp(44px,10.2vw,76px)}
+  .launch-flow{gap:14px;margin-top:21px}
+  .launch-flow li{min-height:60px;padding-inline:6px}
+  .launch-flow li:not(:last-child)::after{right:-12px;font-size:10px}
+  .launch-flow strong{font-size:19px}
+  .launch-flow span,.launch-proof dt{font-size:11px}
+}

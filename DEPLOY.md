@@ -9,4 +9,4 @@ Static site. Serve this folder as the web root; no build step on the host.
 - Canonical and og URLs point to https://cordon.aifrontier.tech (set in `build-locales.py` and `template.html`).
 - The demo shows decisions recorded from Cordon 0.13.0 (`scenarios.json`, `verified-results.json`, `reproduce.mjs`, `PROOF.md`); no agent runs on the page.
 
-- MCP quickstart links and the `/mcp-quickstart/` routes use the public index on Cordon’s `mcp-release-evidence` branch. Release CI updates the index after the quickstart checks pass. The static fallback links point to v0.15.5.
+- MCP quickstart links and the `/mcp-quickstart/` routes use the public index on Cordon’s `mcp-release-evidence` branch. Release CI updates the index after the quickstart checks pass. The static fallback links point to v0.15.6.
