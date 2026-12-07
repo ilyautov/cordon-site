@@ -36,12 +36,12 @@ const caseCopy: Record<CaseKey, CaseCopy> = {
 }
 const installation: Record<string, { label: string; command: string; note: string; docs: string; title: string }> = {
   claude: { label: 'В ЧАТЕ CLAUDE CODE', command: '/plugin marketplace add ilyautov/cordon\n/plugin install cordon@cordon', note: 'Перезапустите Claude Code. Проверьте регистрацию хуков через /hooks, затем выполните самопроверку и настройте политику по инструкции.', docs: 'install.md', title: 'Инструкция для Claude Code' },
-  codex: { label: 'В ТЕРМИНАЛЕ / CODEX CLI', command: 'npm install -g @ilyautov/cordon@0.13.0\ncordon init --profile coding', note: 'Затем добавьте три записи хуков в ~/.codex/hooks.json и подтвердите их доверие в /hooks. Codex никого не спрашивает: сомнительный вызов отклоняется с одноразовым cordon approve <id>.', docs: 'install-codex.md', title: 'Инструкция для Codex CLI' },
+  codex: { label: 'В ТЕРМИНАЛЕ / CODEX CLI', command: 'npm install -g @ilyautov/cordon@0.16.0\ncordon init --profile coding', note: 'Затем добавьте три записи хуков в ~/.codex/hooks.json и подтвердите их доверие в /hooks. Codex никого не спрашивает: сомнительный вызов отклоняется с одноразовым cordon approve <id>.', docs: 'install-codex.md', title: 'Инструкция для Codex CLI' },
   gemini: { label: 'В ТЕРМИНАЛЕ / GEMINI CLI', command: 'gemini extensions install https://github.com/ilyautov/cordon', note: 'Перезапустите Gemini CLI. Для адаптера есть автоматические тесты; живой прогон в документации пока не подтверждён.', docs: 'install-gemini.md', title: 'Инструкция для Gemini CLI' },
-  kimi: { label: 'В ТЕРМИНАЛЕ / KIMI CODE', command: 'npm install -g @ilyautov/cordon@0.13.0\ncordon init --profile coding', note: 'Затем добавьте три блока [[hooks]] в ~/.kimi-code/config.toml по инструкции. Kimi не задаёт вопросов: сомнительный вызов отклоняется с одноразовым cordon approve <id>.', docs: 'install-kimi.md', title: 'Инструкция для Kimi Code' },
-  deepseek: { label: 'ЧЕРЕЗ МОСТ / DEEPSEEK HARNESS', command: 'npm install -g @ilyautov/cordon@0.13.0\ncordon init --profile coding', note: 'Cordon подключается через мост @deepseek-ai/dsh-hooks-claude-code по инструкции. Живого прогона для DeepSeek Harness пока нет: поведение моста прочитано по его исходному коду.', docs: 'install-deepseek.md', title: 'Инструкция для DeepSeek Harness' },
-  mcp: { label: 'ПАКЕТ / MCP-ГЕЙТВЕЙ', command: 'npm install -g @ilyautov/cordon@0.13.0\ncordon mcp --help', note: 'В конфигурации MCP-хоста направьте запуск своего сервера через cordon mcp. Точная команда зависит от сервера; пример подключения есть в руководстве.', docs: 'install-mcp.md', title: 'Подключение MCP-гейтвея' },
-  langchain: { label: 'В ПРОЕКТЕ / LANGCHAIN.JS', command: 'npm install @ilyautov/cordon@0.13.0', note: 'Установка пакета сама по себе не включает защиту. Подключите createCordonMiddleware к createAgent и задайте политику по инструкции.', docs: 'install-langchain.md', title: 'Подключение middleware' },
+  kimi: { label: 'В ТЕРМИНАЛЕ / KIMI CODE', command: 'npm install -g @ilyautov/cordon@0.16.0\ncordon init --profile coding', note: 'Затем добавьте три блока [[hooks]] в ~/.kimi-code/config.toml по инструкции. Kimi не задаёт вопросов: сомнительный вызов отклоняется с одноразовым cordon approve <id>.', docs: 'install-kimi.md', title: 'Инструкция для Kimi Code' },
+  deepseek: { label: 'ЧЕРЕЗ МОСТ / DEEPSEEK HARNESS', command: 'npm install -g @ilyautov/cordon@0.16.0\ncordon init --profile coding', note: 'Cordon подключается через мост @deepseek-ai/dsh-hooks-claude-code по инструкции. Живого прогона для DeepSeek Harness пока нет: поведение моста прочитано по его исходному коду.', docs: 'install-deepseek.md', title: 'Инструкция для DeepSeek Harness' },
+  mcp: { label: 'ПАКЕТ / MCP-ГЕЙТВЕЙ', command: 'npm install -g @ilyautov/cordon@0.16.0\ncordon mcp --help', note: 'В конфигурации MCP-хоста направьте запуск своего сервера через cordon mcp. Точная команда зависит от сервера; пример подключения есть в руководстве.', docs: 'install-mcp.md', title: 'Подключение MCP-гейтвея' },
+  langchain: { label: 'В ПРОЕКТЕ / LANGCHAIN.JS', command: 'npm install @ilyautov/cordon@0.16.0', note: 'Установка пакета сама по себе не включает защиту. Подключите createCordonMiddleware к createAgent и задайте политику по инструкции.', docs: 'install-langchain.md', title: 'Подключение middleware' },
 }
 
 function element<T extends HTMLElement>(selector: string): T {
@@ -67,7 +67,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-install]').forEach(button =>
     put('#install-command', data.command)
     put('#install-note', data.note)
     put('#install-docs', t(data.title) + ' ↗')
-    element<HTMLAnchorElement>('#install-docs').href = 'https://github.com/ilyautov/cordon/blob/v0.13.0/docs/' + data.docs
+    element<HTMLAnchorElement>('#install-docs').href = 'https://github.com/ilyautov/cordon/blob/v0.16.0/docs/' + data.docs
     put('#copy-status', '')
   })
 })
